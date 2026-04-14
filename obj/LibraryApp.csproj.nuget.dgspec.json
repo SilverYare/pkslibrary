@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\User\\Desktop\\library\\libraryapp\\LibraryApp.csproj": {}
+    "C:\\Users\\User\\Desktop\\library\\LibraryApp\\LibraryApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\User\\Desktop\\library\\libraryapp\\LibraryApp.csproj": {
+    "C:\\Users\\User\\Desktop\\library\\LibraryApp\\LibraryApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\Desktop\\library\\libraryapp\\LibraryApp.csproj",
+        "projectUniqueName": "C:\\Users\\User\\Desktop\\library\\LibraryApp\\LibraryApp.csproj",
         "projectName": "LibraryApp",
-        "projectPath": "C:\\Users\\User\\Desktop\\library\\libraryapp\\LibraryApp.csproj",
+        "projectPath": "C:\\Users\\User\\Desktop\\library\\LibraryApp\\LibraryApp.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\Desktop\\library\\libraryapp\\obj\\",
+        "outputPath": "C:\\Users\\User\\Desktop\\library\\LibraryApp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
